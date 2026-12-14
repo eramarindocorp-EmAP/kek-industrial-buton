@@ -1,22 +1,20 @@
 # BIIEH — Buton Integrated Industrial & Energy Hub
 
-Website statis untuk kerangka pengembangan BIIEH. Dibangun langsung di GitHub Pages.
+Public website and project-information layer for the BIIEH concept. This repository is deliberately limited to public-facing content.
 
-## Publikasi GitHub Pages
-1. Buka **Settings → Pages**.
-2. Pada **Build and deployment**, pilih **Deploy from a branch**.
-3. Pilih branch `main`, folder `/(root)`, lalu **Save**.
-4. Tunggu workflow Pages selesai; URL akan muncul di halaman Settings → Pages.
+## Deploy on GitHub Pages
+The workflow in `.github/workflows/pages.yml` uses GitHub Actions. It includes Pages enablement. After the first successful workflow run, check **Settings → Pages** for the published URL and confirm the source is **GitHub Actions**.
 
-## Isi
-- Ringkasan strategis, tujuh klaster, peta konteks, masterplan bertahap.
-- Ilustrasi bobot klaster (bukan CAPEX final).
-- Governance, compliance gates dan referensi.
-- Responsive desktop/mobile, HTML/CSS/JS tanpa framework atau hosting pihak ketiga.
+## Public pages
+- `index.html` — main project presentation, clusters, masterplan, site-context and governance.
+- `investment-dashboard.html` — public financial-governance overview, investor ecosystem categories and project-readiness gates.
+- `data/public-dashboard.json` — machine-readable public status summary.
+- `.github/workflows/pages.yml` — GitHub Pages deployment.
 
-## Batasan akurasi
-BIIEH masih konsep dan kandidat kajian. Kandidat Galanti–Wolowa serta 12 ha/200 ha bukan tapak atau batas legal final. Tidak ada klaim penetapan KEK, kepemilikan lahan, investor terikat, pendanaan cair, ataupun cadangan sumber daya. Semua harus diverifikasi lewat due diligence, studi, konsultasi dan persetujuan berwenang.
+## Data classification
+This repository is public. Do **not** upload internal financial model workbooks, detailed CAPEX/OPEX, revenue assumptions, NPV/IRR, debt/DSCR schedules, named investor registers, contact information, outreach notes, NDAs, due diligence files or internal decision papers. Keep those in access-controlled internal storage and only publish an approved, redacted summary.
 
-Foto industri/Asbuton adalah foto dokumentasi referensi dari sumber yang ditautkan di halaman, bukan representasi aset BIIEH. Pastikan hak pakai dan atribusi dipenuhi sebelum penggunaan komersial.
+## Accuracy and project status
+BIIEH remains a concept / pre-feasibility preparation initiative. Galanti–Wolowa and any previously discussed area dimensions are candidate planning inputs only, not a final boundary, land-control proof or KEK designation. No investor commitment, financing close, resource reserve, construction approval or operating permit is claimed here.
 
-Financial scenario figures are explicitly illustrative and should not be used for investment decisions without a validated feasibility study and reviewed model.
+Public project content must distinguish verified external references from internal assumptions. Photos are illustrative/source-referenced materials and are not proof of project ownership or site conditions. Verify image usage rights before commercial reuse.
