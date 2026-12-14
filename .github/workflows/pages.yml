@@ -24,6 +24,8 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Validate HTML, links and public data
+        run: python3 scripts/validate_site.py
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
