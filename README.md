@@ -26,3 +26,14 @@ Public project content must distinguish verified external references from intern
 
 ## Regulatory status
 The repository references PP 40/2021 and PP 22/2021 using official BPK JDIH records as checked on 14 December 2026. Obtain current Indonesian legal advice before any formal KEK application or environmental/permitting action.
+
+## Project Control Center
+- `project-control.html` — public interactive dashboard for seven workstreams, 22 work packages, decision gates and KPI dictionary.
+- `data/project-control.json` — source of truth for public planning status; no confidential financial, investor or land data.
+- All work packages initially remain `Belum dimulai`; actual progress is zero until the PMO accepts evidence.
+- `docs/11-project-controls-kpi-framework.md` — KPI formula and reporting rules.
+- `docs/12-procurement-readiness-framework.md` — procurement and contracting governance.
+- `docs/13-hse-operational-readiness-framework.md` — HSE and operational readiness requirements.
+
+## Updating project status
+Only update `data/project-control.json` after the underlying activity is authorized and evidence is submitted and accepted. Record owner, evidence reference, actual date and reviewer. Never infer progress from planning documents or meetings alone.
