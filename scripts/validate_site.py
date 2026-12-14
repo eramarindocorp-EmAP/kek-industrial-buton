@@ -138,7 +138,7 @@ def main():
     try:
         ui_css = (ROOT / "assets/css/site-ui.css").read_text(encoding="utf-8")
         ui_js = (ROOT / "assets/js/site-ui.js").read_text(encoding="utf-8")
-        if 'data-site-theme="night"' not in ui_css or 'data-site-theme="night"' not in ui_js:
+        if 'body[data-site-theme="night"]' not in ui_css or 'document.body.dataset.siteTheme=night?"night":"day"' not in ui_js:
             errors.append("day/night theme rules or controller are missing")
         if 'html[dir="rtl"]' not in ui_css or 'new Set(["ar","he"])' not in ui_js:
             errors.append("RTL layout support for Arabic and Hebrew is missing")
