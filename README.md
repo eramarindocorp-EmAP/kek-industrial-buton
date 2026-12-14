@@ -37,3 +37,21 @@ The repository references PP 40/2021 and PP 22/2021 using official BPK JDIH reco
 
 ## Updating project status
 Only update `data/project-control.json` after the underlying activity is authorized and evidence is submitted and accepted. Record owner, evidence reference, actual date and reviewer. Never infer progress from planning documents or meetings alone.
+
+## 13-language and day/night interface
+All four public pages now share a language selector and day/night theme control. Supported locales:
+1. Indonesian (id)
+2. English (en)
+3. German (de)
+4. French (fr)
+5. Spanish (es)
+6. Portuguese (pt)
+7. Arabic (ar, RTL)
+8. Hebrew (he, RTL)
+9. Simplified Chinese (zh)
+10. Japanese (ja)
+11. Korean (ko)
+12. Hindi (hi)
+13. Russian (ru)
+
+Language and theme preferences are stored locally in the visitor's browser. Arabic and Hebrew use right-to-left layout. Principal navigation, page titles, key headings, dashboard labels and summaries are localized. Detailed technical/legal reference documents remain in their controlled source language until specialist translation and review are completed.
