@@ -18,3 +18,11 @@ This repository is public. Do **not** upload internal financial model workbooks,
 BIIEH remains a concept / pre-feasibility preparation initiative. Galanti–Wolowa and any previously discussed area dimensions are candidate planning inputs only, not a final boundary, land-control proof or KEK designation. No investor commitment, financing close, resource reserve, construction approval or operating permit is claimed here.
 
 Public project content must distinguish verified external references from internal assumptions. Photos are illustrative/source-referenced materials and are not proof of project ownership or site conditions. Verify image usage rights before commercial reuse.
+
+## Project delivery framework
+- `project-delivery.html` — public PMO, seven-cluster operating model, site screening, technical due diligence, ESG/HAM and 90-day plan.
+- `docs/` — public governance and study frameworks, risk register, evidence register template, PIM framework and acceptance matrix.
+- `scripts/validate_site.py` — static validation of HTML structure, internal links and public JSON data.
+
+## Regulatory status
+The repository references PP 40/2021 and PP 22/2021 using official BPK JDIH records as checked on 14 December 2026. Obtain current Indonesian legal advice before any formal KEK application or environmental/permitting action.
