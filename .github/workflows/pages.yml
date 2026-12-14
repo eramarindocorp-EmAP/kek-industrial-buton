@@ -26,6 +26,8 @@ jobs:
           enablement: true
       - name: Validate HTML, links and public data
         run: python3 scripts/validate_site.py
+      - name: Check shared JavaScript syntax
+        run: node --check assets/js/site-ui.js
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
