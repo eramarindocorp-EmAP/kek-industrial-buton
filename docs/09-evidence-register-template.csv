@@ -1,0 +1,15 @@
+Evidence ID,Workstream,Document / evidence required,Source entity,Document owner,Issue date,Revision,Geographic scope,Method / standard,Validation status,Confidence,Classification,Related decision gate,Gap / action
+EVD-001,Legal & KEK,Current legal opinion on proposer route,,,,,,,,Not reviewed,Low,Restricted,G0,Commission Indonesian legal counsel
+EVD-002,Site & land,Surveyed boundary polygon and coordinate metadata,,,,,,,,Not received,Low,Highly restricted,G1,Obtain licensed survey
+EVD-003,Site & land,Cadastral/title and encumbrance search,,,,,,,,Not received,Low,Highly restricted,G1,Obtain legal search with access authority
+EVD-004,Spatial,RTRW/RDTR conformity response from competent authority,,,,,,,,Not received,Low,Restricted,G1,Submit formal information request
+EVD-005,Technical,Feedstock source and supply-rights evidence,,,,,,,,Not received,Low,Restricted,G2,Verify legal source and chain of custody
+EVD-006,Technical,Independent sampling plan and lab certificates,,,,,,,,Not received,Low,Restricted,G2,Appoint qualified independent lab
+EVD-007,Commercial,Independent market and buyer requirements study,,,,,,,,Not received,Low,Restricted,G2,Commission market assessment
+EVD-008,Marine,Hydrographic and metocean survey,,,,,,,,Not received,Low,Restricted,G2,Define survey scope and access
+EVD-009,Utilities,Written power and raw-water availability evidence,,,,,,,,Not received,Low,Restricted,G2,Request utility provider data
+EVD-010,Environment,Environmental and biodiversity baseline report,,,,,,,,Not received,Low,Restricted,G2,Commission seasonal baseline scope
+EVD-011,Social & HAM,Stakeholder and livelihood baseline,,,,,,,,Not received,Low,Highly restricted,G2,Commission ethical social assessment
+EVD-012,Finance,Reviewed integrated feasibility financial model,,,,,,,,Not received,Low,Highly restricted,G3,Rebuild from validated source data
+EVD-013,Funding,Binding funding evidence / conditions precedent,,,,,,,,Not received,Low,Highly restricted,G4,Do not represent as committed until verified
+EVD-014,KEK,Environmental approval and complete proposal dossier,,,,,,,,Not received,Low,Restricted,G3,Determine competent approval route
