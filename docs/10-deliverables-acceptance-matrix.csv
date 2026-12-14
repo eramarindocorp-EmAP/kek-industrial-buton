@@ -1,0 +1,12 @@
+Deliverable ID,Deliverable,Owner,Reviewer,Acceptance criteria,Gate,Classification
+DLV-001,Approved project charter and authority matrix,PMO Director,Board,Scope reserved matters decision rights and spending authority explicit,G0,Internal
+DLV-002,Updated regulatory and KEK pathway opinion,Legal Lead,External Indonesian counsel,Current law cited proposal route and documentary requirements confirmed,G0,Restricted
+DLV-003,Evidence register and data gap assessment,Document Controller,PMO Director,Every material claim sourced dated owned and classified,G0,Internal
+DLV-004,Candidate site constraints and land matrix,Legal & Land Lead,Independent surveyor / counsel,Survey coordinates title spatial access and usage claims traceable,G1,Highly restricted
+DLV-005,Technical options and feedstock validation report,Technical Lead,Independent engineer / lab,Sampling and quality evidence representative, methods traceable, limitations stated,G2,Restricted
+DLV-006,Market and logistics study,Commercial Lead,Independent market adviser,Buyer needs delivered costs competitors and demand assumptions sourced,G2,Restricted
+DLV-007,ESG/HAM baseline and engagement plan,ESG Lead,Independent social/environmental specialists,Field methods ethical controls grievance and mitigation are adequate,G2,Highly restricted
+DLV-008,Integrated pre-feasibility report,PMO Director,Independent reviewer,Technical commercial land spatial ESG and financial assumptions reconcile,G2,Restricted
+DLV-009,Audited feasibility model,Finance Lead,Independent financial model reviewer,Formula integrity, source trail, sensitivities and tax/financing review complete,G3,Highly restricted
+DLV-010,Controlled Project Information Memorandum,Finance & Legal,Board and external counsel,Source citations disclaimers risk factors and authorized release recorded,G3,Highly restricted
+DLV-011,Final Investment Decision pack,PMO Director,Board,Permits financing contracts risks and readiness demonstrate FID criteria,G4,Highly restricted
