@@ -1,0 +1,98 @@
+{
+  "title": "BIIEH Public Project Status",
+  "asOf": "2026-12-14",
+  "project": {
+    "name": "Buton Integrated Industrial & Energy Hub",
+    "abbreviation": "BIIEH",
+    "stage": "Concept stage / pre-feasibility preparation",
+    "kekDesignation": "No final KEK designation is claimed",
+    "candidateLocation": "Galanti–Wolowa, Kabupaten Buton, Sulawesi Tenggara — candidate study area only",
+    "landStatus": "Final boundaries, land rights and control are not evidenced in this public project record"
+  },
+  "clusters": [
+    {
+      "name": "Asbuton technology & downstream materials",
+      "role": "Processing, product upgrading, testing and qualification"
+    },
+    {
+      "name": "Port & logistics",
+      "role": "Terminal, marine operations, storage and supply chain"
+    },
+    {
+      "name": "Energy & utilities",
+      "role": "Power, water, steam, waste and energy integration"
+    },
+    {
+      "name": "Agroindustry",
+      "role": "Agricultural and fishery value-chain processing"
+    },
+    {
+      "name": "Blue economy",
+      "role": "Sustainable fisheries, coastal economy and marine services"
+    },
+    {
+      "name": "Human capital & R&D",
+      "role": "Vocational training, certification, research and local suppliers"
+    },
+    {
+      "name": "Digital & AOCC",
+      "role": "Project controls, operations visibility, asset data and cyber governance"
+    }
+  ],
+  "financial": {
+    "visibility": "Internal-only",
+    "modelStatus": "Illustrative scenario; not bankable and not an investment offer",
+    "publicFinancialValuesPublished": false,
+    "validationRequired": [
+      "Technical capacity and process design",
+      "Market and offtake evidence",
+      "CAPEX/OPEX build-up",
+      "Tax and financing structure",
+      "Downside and sensitivity analysis",
+      "Independent model review",
+      "Board investment approval"
+    ]
+  },
+  "investorLandscape": {
+    "visibility": "Public category-level summary only",
+    "namedCounterpartiesPublished": false,
+    "contactOrOutreachNotesPublished": false,
+    "commitmentStatus": "No signed BIIEH investment commitment, term sheet or financial close is evidenced in the available project record",
+    "categories": [
+      "Asbuton technology & materials",
+      "Energy & utilities",
+      "Port & logistics",
+      "EPC & engineering",
+      "Development finance",
+      "Institutional capital",
+      "Local & regional ecosystem"
+    ]
+  },
+  "readiness": [
+    {
+      "workstream": "Legal entity & KEK proposal",
+      "status": "Not evidenced"
+    },
+    {
+      "workstream": "Site, land & spatial",
+      "status": "Candidate only"
+    },
+    {
+      "workstream": "Technical & market",
+      "status": "Pre-study"
+    },
+    {
+      "workstream": "Environment, human rights & community",
+      "status": "Baseline pending"
+    },
+    {
+      "workstream": "Financial model & bankability",
+      "status": "Illustrative only"
+    },
+    {
+      "workstream": "Procurement & construction",
+      "status": "Not approved"
+    }
+  ],
+  "disclosure": "This dataset is a public summary only. It contains no detailed financial model, confidential investor list, contact data, or internal outreach notes."
+}
