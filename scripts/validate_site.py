@@ -116,6 +116,41 @@ def main():
     except Exception as exc:
         errors.append(f"project-control JSON invalid: {exc}")
 
+    # Validate the shared 13-language pack and the shared theme/language interface.
+    try:
+        locale_pack = json.loads((ROOT / "data/site-locales.json").read_text(encoding="utf-8"))
+        required_locales = {"id", "en", "de", "fr", "es", "pt", "ar", "he", "zh", "ja", "ko", "hi", "ru"}
+        languages = locale_pack.get("languages", [])
+        codes = {item.get("code") for item in languages}
+        if len(languages) != 13 or codes != required_locales:
+            errors.append("site locale pack must contain exactly the 13 approved language codes")
+        rtl_codes = {item.get("code") for item in languages if item.get("dir") == "rtl"}
+        if rtl_codes != {"ar", "he"}:
+            errors.append("Arabic and Hebrew must be configured as the RTL locales")
+        key_count = len(locale_pack.get("keys", []))
+        for code in required_locales:
+            values = locale_pack.get("translations", {}).get(code, [])
+            if len(values) != key_count:
+                errors.append(f"locale {code} has {len(values)} translations; expected {key_count}")
+    except Exception as exc:
+        errors.append(f"site locale pack invalid: {exc}")
+
+    try:
+        ui_css = (ROOT / "assets/css/site-ui.css").read_text(encoding="utf-8")
+        ui_js = (ROOT / "assets/js/site-ui.js").read_text(encoding="utf-8")
+        if 'data-site-theme="night"' not in ui_css or 'data-site-theme="night"' not in ui_js:
+            errors.append("day/night theme rules or controller are missing")
+        if 'html[dir="rtl"]' not in ui_css or 'new Set(["ar","he"])' not in ui_js:
+            errors.append("RTL layout support for Arabic and Hebrew is missing")
+        if "localStorage" not in ui_js:
+            errors.append("language/theme preferences must persist locally in the visitor's browser")
+        for page_name in required_pages:
+            content = (ROOT / page_name).read_text(encoding="utf-8")
+            if 'assets/css/site-ui.css' not in content or 'assets/js/site-ui.js' not in content:
+                errors.append(f"{page_name} is missing the shared language/theme interface")
+    except Exception as exc:
+        errors.append(f"shared site UI assets invalid: {exc}")
+
     if errors:
         for error in errors:
             print("ERROR:", error)
