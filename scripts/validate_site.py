@@ -91,7 +91,7 @@ def main():
             errors.append("public dashboard must not publish named counterparties")
     except Exception as exc:
         errors.append(f"public dashboard JSON invalid: {exc}")
-    required = {"index.html", "investment-dashboard.html", "project-delivery.html"}
+    required = {"index.html", "investment-dashboard.html", "project-delivery.html", "project-control.html"}
     missing = required - set(all_pages)
     if missing:
         errors.append("missing required pages: " + ", ".join(sorted(missing)))
