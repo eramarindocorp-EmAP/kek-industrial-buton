@@ -128,10 +128,14 @@ def main():
         if rtl_codes != {"ar", "he"}:
             errors.append("Arabic and Hebrew must be configured as the RTL locales")
         key_count = len(locale_pack.get("keys", []))
+        if key_count < 90:
+            errors.append("site locale pack must include the full page-summary translation set")
         for code in required_locales:
             values = locale_pack.get("translations", {}).get(code, [])
             if len(values) != key_count:
                 errors.append(f"locale {code} has {len(values)} translations; expected {key_count}")
+            if any(not value for value in values):
+                errors.append(f"locale {code} contains empty translations")
     except Exception as exc:
         errors.append(f"site locale pack invalid: {exc}")
 
