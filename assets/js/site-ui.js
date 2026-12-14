@@ -46,9 +46,10 @@ function refreshTranslatedSpans(dict){
 }
 function addTools(){
  const header=document.querySelector("header.nav, header.navbar, .nav");
- if(!header||$(".site-tools"))return;
+ if(!header||$("site-tools"))return;
  const wrap=document.createElement("div");
  wrap.className="site-tools";
+ wrap.id="site-tools";
  wrap.setAttribute("data-no-i18n","true");
  wrap.innerHTML='<label class="language-label" for="site-language">Language</label><select id="site-language" aria-label="Select website language"></select><button class="theme-toggle" id="site-theme-toggle" type="button" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☀</span><span class="theme-label">Mode Pagi</span></button>';
  header.appendChild(wrap);
@@ -87,9 +88,9 @@ function applyLanguage(code,persist){
  localizeRoot(document.body,dict);
  const titleMap={
   "index.html":{"id":"BIIEH | Buton Integrated Industrial & Energy Hub","en":"BIIEH | Buton Integrated Industrial & Energy Hub","de":"BIIEH | Integrierter Industrie- und Energiehub Buton","fr":"BIIEH | Pôle industriel et énergétique intégré de Buton","es":"BIIEH | Centro Industrial y Energético Integrado de Buton","pt":"BIIEH | Hub Industrial e Energético Integrado de Buton","ar":"BIIEH | مركز بوتون الصناعي والطاقة المتكامل","he":"BIIEH | מרכז התעשייה והאנרגיה המשולב בבוטון","zh":"BIIEH | Buton综合工业与能源中心","ja":"BIIEH | ブトン統合産業・エネルギーハブ","ko":"BIIEH | 부톤 통합 산업·에너지 허브","hi":"BIIEH | बुटोन एकीकृत औद्योगिक एवं ऊर्जा केंद्र","ru":"BIIEH | Интегрированный промышленно-энергетический центр Бутон"},
-  "investment-dashboard.html":{"en":"Project & Investment Dashboard | BIIEH","de":"Projekt- und Investitionsdashboard | BIIEH","fr":"Tableau de bord projet et investissement | BIIEH","es":"Panel de proyecto e inversión | BIIEH","pt":"Painel de Projeto e Investimento | BIIEH","ar":"لوحة المشروع والاستثمار | BIIEH","he":"לוח פרויקט והשקעות | BIIEH","zh":"项目与投资仪表板 | BIIEH","ja":"プロジェクト・投資ダッシュボード | BIIEH","ko":"프로젝트·투자 대시보드 | BIIEH","hi":"परियोजना एवं निवेश डैशबोर्ड | BIIEH","ru":"Панель проекта и инвестиций | BIIEH"},
-  "project-delivery.html":{"en":"Project Delivery Framework | BIIEH","de":"Projektumsetzungsrahmen | BIIEH","fr":"Cadre de mise en œuvre du projet | BIIEH","es":"Marco de ejecución del proyecto | BIIEH","pt":"Estrutura de execução do projeto | BIIEH","ar":"إطار تنفيذ المشروع | BIIEH","he":"מסגרת ביצוע הפרויקט | BIIEH","zh":"项目实施框架 | BIIEH","ja":"プロジェクト実行フレームワーク | BIIEH","ko":"프로젝트 실행 프레임워크 | BIIEH","hi":"परियोजना कार्यान्वयन ढाँचा | BIIEH","ru":"Рамочная модель реализации проекта | BIIEH"},
-  "project-control.html":{"en":"Project Control Dashboard | BIIEH","de":"Projektsteuerungsdashboard | BIIEH","fr":"Tableau de contrôle du projet | BIIEH","es":"Panel de control del proyecto | BIIEH","pt":"Painel de controle do projeto | BIIEH","ar":"لوحة التحكم بالمشروع | BIIEH","he":"לוח בקרת פרויקט | BIIEH","zh":"项目控制仪表板 | BIIEH","ja":"プロジェクト管理ダッシュボード | BIIEH","ko":"프로젝트 관리 대시보드 | BIIEH","hi":"परियोजना नियंत्रण डैशबोर्ड | BIIEH","ru":"Панель управления проектом | BIIEH"}
+  "investment-dashboard.html":{"id":"Dashboard Proyek & Investasi | BIIEH","en":"Project & Investment Dashboard | BIIEH","de":"Projekt- und Investitionsdashboard | BIIEH","fr":"Tableau de bord projet et investissement | BIIEH","es":"Panel de proyecto e inversión | BIIEH","pt":"Painel de Projeto e Investimento | BIIEH","ar":"لوحة المشروع والاستثمار | BIIEH","he":"לוח פרויקט והשקעות | BIIEH","zh":"项目与投资仪表板 | BIIEH","ja":"プロジェクト・投資ダッシュボード | BIIEH","ko":"프로젝트·투자 대시보드 | BIIEH","hi":"परियोजना एवं निवेश डैशबोर्ड | BIIEH","ru":"Панель проекта и инвестиций | BIIEH"},
+  "project-delivery.html":{"id":"Kerangka Pelaksanaan Proyek | BIIEH","en":"Project Delivery Framework | BIIEH","de":"Projektumsetzungsrahmen | BIIEH","fr":"Cadre de mise en œuvre du projet | BIIEH","es":"Marco de ejecución del proyecto | BIIEH","pt":"Estrutura de execução do projeto | BIIEH","ar":"إطار تنفيذ المشروع | BIIEH","he":"מסגרת ביצוע הפרויקט | BIIEH","zh":"项目实施框架 | BIIEH","ja":"プロジェクト実行フレームワーク | BIIEH","ko":"프로젝트 실행 프레임워크 | BIIEH","hi":"परियोजना कार्यान्वयन ढाँचा | BIIEH","ru":"Рамочная модель реализации проекта | BIIEH"},
+  "project-control.html":{"id":"Dashboard Kendali Proyek | BIIEH","en":"Project Control Dashboard | BIIEH","de":"Projektsteuerungsdashboard | BIIEH","fr":"Tableau de contrôle du projet | BIIEH","es":"Panel de control del proyecto | BIIEH","pt":"Painel de controle do projeto | BIIEH","ar":"لوحة التحكم بالمشروع | BIIEH","he":"לוח בקרת פרויקט | BIIEH","zh":"项目控制仪表板 | BIIEH","ja":"プロジェクト管理ダッシュボード | BIIEH","ko":"프로젝트 관리 대시보드 | BIIEH","hi":"परियोजना नियंत्रण डैशबोर्ड | BIIEH","ru":"Панель управления проектом | BIIEH"}
  };
  const page=(location.pathname.split("/").pop()||"index.html");
  const localizedTitle=titleMap[page]?.[activeLanguage];
